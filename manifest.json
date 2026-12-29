@@ -1,0 +1,24 @@
+{
+  "name": "Yamaha Force 155 的一生（142,836 km 紀實）",
+  "short_name": "Force 155",
+  "description": "142,836 公里、2,694 天、16 條輪胎——Yamaha Force 155 七年高雄街頭互動專題與全生涯保修總帳",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#18181b",
+  "theme_color": "#faf8f5",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
